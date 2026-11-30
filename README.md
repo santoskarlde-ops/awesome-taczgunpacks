@@ -23,7 +23,7 @@ This repository is an index, not a file-hosting repository. It contains no gunpa
 
 ## How to install a gunpack
 
-**[TaCZ](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) itself is required.** (Replace this link if you prefer another official source, such as the [Modrinth page](https://modrinth.com/mod/timeless-and-classics-zero).)
+**[TaCZ](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) itself is required.**
 
 1. Open the gunpack's linked original source.
 2. Download the gunpack from the author's page.
